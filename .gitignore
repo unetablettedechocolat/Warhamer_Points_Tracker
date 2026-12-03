@@ -2,7 +2,4 @@
 backend/.vscode/settings.json
 backend/.env
 backend/db.sqlite3
-backend/WarhammerPointCounter/__pycache__/__init__.cpython-314.pyc
-backend/WarhammerPointCounter/__pycache__/settings.cpython-314.pyc
-backend/WarhammerPointCounter/__pycache__/urls.cpython-314.pyc
-backend/WarhammerPointCounter/__pycache__/wsgi.cpython-314.pyc
+backend/WarhammerPointCounter/__pycache__/
