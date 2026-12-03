@@ -10,8 +10,18 @@ class Acount(AbstractBaseUser):
 
 
 class Team(models.Model):
+    class Disposition(models.IntegerChoices):
+            TAKE_AND_HOLD = 0
+            DISRUPTION = 1
+            PURGE_THE_FOE = 2
+            PRIORITY_ASSETS = 3
+            RECONNAISSANCE = 4
+
+            
     idTeam = models.BigAutoField(primary_key=True)
-    disposition = models.IntegerField()
+    teamName = models.CharField()
+    disposition = models.IntegerField(choices=Disposition)
+
 
 
 class Games(models.Model):
