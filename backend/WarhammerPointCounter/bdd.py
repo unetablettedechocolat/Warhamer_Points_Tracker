@@ -38,7 +38,7 @@ class Missions(models.Model):
     principal = models.BooleanField()
 
 
-class MissionLinke(models.Model):
+class MissionLink(models.Model):
     pk = models.CompositePrimaryKey("id_mission", "id_team")
     id_mission = models.ForeignKey(Missions, on_delete=models.CASCADE)
     id_team = models.ForeignKey(Team, on_delete=models.CASCADE)
