@@ -19,3 +19,8 @@ docker compose exec web python manage.py createsuperuser
 ```
 
 En dehors de Docker, si `DB_HOST` n'est pas défini, Django continue d'utiliser SQLite.
+
+Pour lancer le serveur django :
+```sh
+python3  manage.py runserver 8000 #ou 8001 si occupé
+```
