@@ -3,6 +3,10 @@ services:
     image: postgres:17-alpine
     restart: unless-stopped
     env_file: .env
+    ports:
+      - "5431:5432"
+    expose:
+      - "5431"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:

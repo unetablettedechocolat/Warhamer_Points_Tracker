@@ -1,5 +1,5 @@
-.vscode/settings.json
-backend/.vscode/settings.json
-backend/.env
-backend/db.sqlite3
-backend/WarhammerPointCounter/__pycache__/
+.vscode
+.env
+mydatabase
+__pycache__
+.DS_Store

@@ -24,3 +24,5 @@ Pour lancer le serveur django :
 ```sh
 python3  manage.py runserver 8000 #ou 8001 si occupé
 ```
+
+./manage.py check  -> vérifie les cohérences

@@ -22,7 +22,6 @@ class Team(models.Model):
     team_name = models.CharField()
     disposition = models.IntegerField(choices=Disposition)
 
-#SELECT disposition FROM Team JOIN Games ON Team.id_team = Games.id_team1 WHERE Games.id_game = ...;
 
 class Games(models.Model):
     id_game = models.BigAutoField(primary_key=True)
@@ -39,6 +38,6 @@ class Missions(models.Model):
 
 
 class MissionLink(models.Model):
-    pk = models.CompositePrimaryKey("id_mission", "id_team")
+    pk = models.CompositePrimaryKey("mission", "team")
     mission = models.ForeignKey(Missions, on_delete=models.CASCADE)
     team = models.ForeignKey(Team, on_delete=models.CASCADE)

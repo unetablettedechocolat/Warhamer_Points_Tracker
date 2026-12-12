@@ -1,15 +1,15 @@
-from bdd import *
+from backend.warhammer.models import *
 import random
 
 def add_random_secondary(id_team):
     """Return a secondary mission for the team in parameter that they haven't already and add it to the database"""
-    secondary_missions = Missions.objects.filter(principal = False).exclude(MissionLinke__id_team = id_team)
+    secondary_missions = Missions.objects.filter(principal = False).exclude(MissionLinke__team = id_team)
     rand_sec = secondary_missions[random.randint(0, secondary_missions.count())]
-    sec = MissionLink(id_team=id_team, id_mission=rand_sec.id_mission)
+    sec = MissionLink(team=id_team, mission=rand_sec.mission)
     sec.save()
 
 def add_primary_mission(id_team, id_mission):
-    prim = MissionLink(id_team=id_team, id_mission = id_mission)
+    prim = MissionLink(team=id_team, mission = id_mission)
     prim.save()
 
 def get_primary_missions(dispoJ1,dispoJ2):
